@@ -163,6 +163,7 @@ bun.lock
 
 # Report-number reservation sentinels (ephemeral, created by reserve-report-num.mjs)
 reports/*-RESERVED.md
+data/cache/
 
 # Backup files. Two shapes exist: `{file}.bak` (normalize-statuses.mjs,
 # dedup-tracker.mjs, tracker.mjs) and `{file}.bak-{ISO timestamp}`
@@ -360,3 +361,4 @@ buildlist-*.yml.progress.json
 *.db-wal
 *.db-shm
 reports/*-RESERVED.md
+data/cache/
