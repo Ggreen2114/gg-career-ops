@@ -1,2 +1,3 @@
 # report	pdf	html	format	date	kind - written by generate-pdf.mjs, do not edit
 001	output/001-toggl-cv-grayson-green-2026-11-30.pdf	output/001-toggl-cv-grayson-green-2026-11-30.html	letter	2026-11-30	cv
+001	output/001-toggl-cover-grayson-green-2026-11-30.pdf		letter	2026-11-30	cover
