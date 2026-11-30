@@ -16,7 +16,7 @@ Master of Business Administration graduate and results-driven sales professional
 **Sales Development Representative** (4MINDS AI Campaign)
 July 2026 - Present
 
-- Generated $800K+ in qualified pipeline after launching the 4MINDS AI campaign through targeted outbound prospecting across enterprise accounts, including multibillion-dollar organizations.
+- Built a qualified pipeline from $0 to $800K+ within 3 months of launching the 4MINDS AI campaign through targeted outbound prospecting across enterprise accounts, including multibillion-dollar organizations; sourced one of the startup's first closed deals.
 - Execute high-volume outbound prospecting through cold calls, personalized emails, and LinkedIn messaging to create qualified sales opportunities.
 - Conduct in-depth account and stakeholder research to identify operational challenges, AI use cases, business trigger events, and executive priorities.
 - Translate complex enterprise AI solutions into business value while maintaining CRM accuracy, coordinating qualified meetings, and supporting sales handoffs.

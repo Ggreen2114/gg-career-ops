@@ -17,14 +17,14 @@ Based in Ennis, TX (Central time). Authorized to work in the US; no sponsorship 
 | 3 | **Project Coordination / Associate PM** (Associate PM, Project Coordinator) | Staff scheduling (+15% productivity); cut delivery delays 30% with sales |
 | 4 | **Business / Strategic Ops & Associate Consulting** (Business Ops Associate, Strategic Ops Associate, Associate Consultant) | Executive stakeholder engagement; research into business priorities; MBA |
 | 5 | **AI Operations** (AI Operations Specialist) | Enterprise AI use-case discovery on the 4MINDS AI campaign |
-| 6 | **Sales Development / Account Executive** — secondary, score one point lower on archetype fit than 1–5 | $800K+ qualified pipeline; high-volume multichannel outreach; Salesforce |
+| 6 | **Sales Development / Account Executive** — secondary, score one point lower on archetype fit than 1–5 | $0 to $800K+ pipeline in 3 months, sourced one of the startup's first closed deals; high-volume multichannel outreach; Salesforce |
 
 Analog titles that count as hits: Onboarding Specialist, Customer Success / Solutions
 Associate (implementation-heavy), Operations Analyst/Associate, Program Coordinator,
 Strategy & Operations Associate, Junior Business Analyst.
 
 ## Proof Points (use exact metrics in matching)
-- $800K+ qualified pipeline generated on the 4MINDS AI campaign (memoryBlue, enterprise accounts)
+- Built qualified pipeline from $0 to $800K+ in 3 months on the 4MINDS AI campaign (memoryBlue, enterprise accounts); sourced one of the startup's first closed deals — lead achievement
 - Order fulfillment speed +20%; inventory discrepancies -25%; order accuracy 98% (East Texas Refrigeration)
 - Staff productivity +15%; delivery delays -30% with sales (East Texas Refrigeration)
 - 95%+ first-contact issue resolution; stockouts -20%; avg transaction value +5% (East Texas Refrigeration)

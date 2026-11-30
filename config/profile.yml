@@ -74,7 +74,7 @@ narrative:
   superpowers: []
   # Proof points — projects, articles, case studies with measurable impact
   proof_points:
-    - { name: "4MINDS AI campaign at memoryBlue", url: "", hero_metric: "$800K+ qualified pipeline" }
+    - { name: "4MINDS AI campaign at memoryBlue", url: "", hero_metric: "$0 to $800K+ qualified pipeline in 3 months; sourced one of the startup's first closed deals" }
   # Optional: dashboard/demo URL with credentials
   # dashboard:
   #   url: "https://janesmith.dev/demo"

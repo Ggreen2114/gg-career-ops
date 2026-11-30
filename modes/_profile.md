@@ -31,7 +31,7 @@ All proof points come from `cv.md`; never add metrics that are not there.
 | Project Coordination / Associate PM | Supervising and scheduling staff (productivity +15%); partnering with sales to cut delivery delays 30%; coordinating inventory counts and reconciliation | cv.md (East Texas Refrigeration) |
 | Business / Strategic Ops & Associate Consulting | Executive-level stakeholder engagement; research into business trigger events and executive priorities; MBA | cv.md (memoryBlue, Education) |
 | AI Operations | Identifying enterprise AI use cases; explaining enterprise AI solutions in business terms; 4MINDS AI campaign | cv.md (memoryBlue) |
-| Sales Development / AE | $800K+ qualified pipeline on the 4MINDS AI campaign; high-volume multichannel outreach; Salesforce/CRM | cv.md (memoryBlue) |
+| Sales Development / AE | $0 to $800K+ qualified pipeline in 3 months on the 4MINDS AI campaign, and sourced one of the startup's first closed deals (lead achievement); high-volume multichannel outreach; Salesforce/CRM | cv.md (memoryBlue) |
 
 ## Your Natural Level & Company-Stage Calibration
 
@@ -56,6 +56,12 @@ answers as a bridge: business training (MBA) + client-facing enterprise AI work
 turn business problems into working processes.
 
 ## Your Cross-cutting Advantage
+
+**Lead achievement (open interviews and summaries with it):** built a qualified
+pipeline from $0 to $800K+ within 3 months on the 4MINDS AI campaign and sourced
+one of the startup's first closed deals (cv.md, memoryBlue). Closed deal value is
+unknown: never state one. For non-sales roles, frame it as building something
+from zero quickly and owning results for a new client.
 
 **"Business-minded operator who can talk to customers and executives."** A
 combination of an MBA, enterprise AI exposure from the client-facing side, and
