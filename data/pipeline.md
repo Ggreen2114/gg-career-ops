@@ -10,8 +10,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/intercom/jobs/8381974 | Intercom | Manager, Account Executives | Chicago, Illinois | posted: 2026-11-12
 - [ ] https://jobs.ashbyhq.com/parloa/44b5f142-a540-43ca-8543-95cd52199195 | Parloa | Enterprise Account Executive | New York · USA · San Francisco | 300000-350000 USD | posted: 2026-11-07
 - [ ] https://jobs.ashbyhq.com/parloa/7a9f6fb5-a207-4f5e-913f-fb33fb573c64 | Parloa | Business Development Representative | New York · USA | 80000-108000 USD | posted: 2026-11-07
-- [ ] https://jobs.ashbyhq.com/Deepgram/56d0068b-a787-4682-983c-3ae900ec8692 | Deepgram | Revenue Operations Analyst | USA - Remote · United States | 120000-148000 USD | posted: 2026-10-20
-- [ ] https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4 | Deepgram | People AI Operations Specialist | USA - Remote · United States · San Francisco, CA · San Francisco · Ann Arbor, Michigan · Ann Arbor · New York City, NY · New York | 123000-150000 USD | posted: 2026-11-18
 - [ ] https://job-boards.greenhouse.io/vercel/jobs/6236516004 | Vercel | Sales Strategy & Operations, Enterprise | Hybrid - San Francisco, New York City | posted: 2026-10-27
 - [ ] https://job-boards.greenhouse.io/vercel/jobs/6236991004 | Vercel | Technical Business Development Representative | Hybrid - San Francisco, New York City, Austin | posted: 2026-10-30
 - [ ] https://jobs.ashbyhq.com/temporal/1aa528e5-5076-4d98-8b07-92444c692ade | Temporal | Business Development Representative | Atlanta, Georgia · Atlanta · United States | 70000 USD | posted: 2026-11-05
@@ -65,7 +63,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/legora/90dd913a-e194-4575-8d56-6ddd95cc5603 | Legora | Account Executive Enterprise | Atlanta · United States | 130000-165000 USD | posted: 2026-11-10
 - [ ] https://jobs.ashbyhq.com/legora/20e5f551-baaf-4e37-a537-28a8f7dcbda4 | Legora | Account Executive Mid-Market | New York City · United States | 106000-130000 USD | posted: 2026-11-10
 - [ ] https://jobs.ashbyhq.com/legora/bb3c65cf-a83f-43e9-a913-e9eaf07ed5aa | Legora | Strategic Account Executive | New York City · United States · San Francisco | 168300-240000 USD | posted: 2026-11-18
-- [ ] https://jobs.ashbyhq.com/toggl/b71bbb04-9b47-4fb7-8a42-e0633b725466 | Toggl | Onboarding Specialist (Americas) | USA - Cleveland · Peru · Canada - Montreal · Mexico · Colombia · USA - Orlando · Canada - Toronto · USA - Pittsburgh · Remote
 - [ ] https://jobs.lever.co/contentsquare/ca88d07e-28c7-42fe-a705-45f8fe09fcad | Hotjar | Senior Enterprise Account Executive - East | New York, New York; Boston, Massachusetts; Remote | 300000-340000 USD | posted: 2026-11-09
 - [ ] https://jobs.lever.co/contentsquare/cbd34701-a9d5-41fc-957c-65e6f2d5c7d2 | Hotjar | Senior Enterprise Account Executive - West | San Francisco, California; Los Angeles, California; Denver, Colorado; Seattle, Washington; Remote | 300000-340000 USD | posted: 2026-11-09
 - [ ] https://jobs.ashbyhq.com/claylabs/7111f7da-3405-433a-8814-f2504c32210b | Clay Labs | ClayDR (Sales Development Representative) | New York · United States | 90000-110000 USD | posted: 2026-11-10
@@ -76,3 +73,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/spotify/3dee8969-3910-4624-a401-45222202522c | Spotify | Senior Analyst, Sales Strategy & Operations - North America | New York, NY | posted: 2026-11-24
 
 ## Processed
+
+- [x] https://jobs.ashbyhq.com/Deepgram/56d0068b-a787-4682-983c-3ae900ec8692 | Deepgram | Revenue Operations Analyst — evaluated 2.5/5 (Skip), report 003
+- [x] https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4 | Deepgram | People AI Operations Specialist — evaluated 2.3/5 (Skip), report 002
+- [x] https://jobs.ashbyhq.com/toggl/b71bbb04-9b47-4fb7-8a42-e0633b725466 | Toggl | Onboarding Specialist (Americas) — evaluated 4.3/5, report 001
