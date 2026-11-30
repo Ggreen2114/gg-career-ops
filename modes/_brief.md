@@ -1,89 +1,75 @@
-# {Your Name} — Triage Brief
+# Grayson Green — Triage Brief
 
-<!-- ============================================================
-     THIS FILE IS YOURS. Copy it to `modes/_brief.md` and fill in the placeholders.
-     Onboarding can copy it with `node doctor.mjs --json --init-templates`.
-     It is USER LAYER — never auto-updated by `node update-system.mjs`.
-
-     PURPOSE: Compact context for first-pass triage agents
-     (`modes/triage.md`). It replaces reading the full evaluation
-     stack — cv.md + _shared.md + _profile.md + profile.yml +
-     oferta.md (tens of thousands of tokens) — with a single small
-     read (~1.5–2K tokens). Full context is still used in full eval.
-
-     KEEP IT SHORT. Every line here is read once per role during a
-     batch triage. Include only what changes a go/no-go decision:
-     archetypes, comp floor, location policy, hard disqualifiers,
-     and your strongest proof points. Leave the deep narrative,
-     negotiation scripts, and STAR stories in _profile.md / cv.md.
-     ============================================================ -->
+<!-- USER LAYER — never auto-updated. Compact context for first-pass triage
+     (`modes/triage.md`). Keep it short: only what changes a go/no-go call. -->
 
 ## Identity
-{One line: seniority, discipline, years, location/timezone, work-authorization
-constraints. e.g. "Senior Backend Engineer — 10+ yrs. Remote (ET). US citizen,
-no sponsorship."}
+Early-career (entry/associate level). MBA (Texas Tech, Aug 2026), BS Baylor (2024).
+Current: enterprise AI Sales Development Rep at memoryBlue (since July 2026).
+Prior: sales assistant + assistant warehouse manager (2020–2024), behavior tech.
+Based in Ennis, TX (Central time). Work authorization: not yet stated.
 
 ## Target Archetypes
-The roles you actually want. Triage scores "archetype fit" against this list.
-A direct hit scores 4–5; an adjacent title scores 3; a mismatch scores 1–2.
-
 | # | Archetype | What they buy (your proof) |
 |---|-----------|----------------------------|
-| 1 | **{Archetype name}** | {the capability/experience that makes you a fit} |
-| 2 | **{Archetype name}** | {...} |
-| 3 | **{Archetype name}** | {...} |
+| 1 | **Implementation / Customer Onboarding** (Implementation Specialist/Consultant/Coordinator) | Explains enterprise AI solutions in business terms; coordinates meetings and sales handoffs; 95%+ first-contact resolution |
+| 2 | **Business & Operations Analyst** (Business Ops Analyst, Business Analyst I, Business Process / Transformation Analyst, Project / Program Analyst) | Account and stakeholder research; warehouse ops gains (fulfillment +20%, discrepancies -25%, 98% accuracy); MBA |
+| 3 | **Project Coordination / Associate PM** (Associate PM, Project Coordinator) | Staff scheduling (+15% productivity); cut delivery delays 30% with sales |
+| 4 | **Business / Strategic Ops & Associate Consulting** (Business Ops Associate, Strategic Ops Associate, Associate Consultant) | Executive stakeholder engagement; research into business priorities; MBA |
+| 5 | **AI Operations** (AI Operations Specialist) | Enterprise AI use-case discovery on the 4MINDS AI campaign |
+| 6 | **Sales Development / Account Executive** — secondary, score one point lower on archetype fit than 1–5 | $800K+ qualified pipeline; high-volume multichannel outreach; Salesforce |
 
-<!-- Optional: "analog" archetypes — same skills, different titles. List them so
-     triage recognizes them as valid targets instead of scoring them as misses. -->
+Analog titles that count as hits: Onboarding Specialist, Customer Success / Solutions
+Associate (implementation-heavy), Operations Analyst/Associate, Program Coordinator,
+Strategy & Operations Associate, Junior Business Analyst.
 
 ## Proof Points (use exact metrics in matching)
-Your strongest, quantified accomplishments. Triage checks how many map to a JD.
-- {Accomplishment — metric, scope, impact}
-- {Accomplishment — metric, scope, impact}
-- {Accomplishment — metric, scope, impact}
+- $800K+ qualified pipeline generated on the 4MINDS AI campaign (memoryBlue, enterprise accounts)
+- Order fulfillment speed +20%; inventory discrepancies -25%; order accuracy 98% (East Texas Refrigeration)
+- Staff productivity +15%; delivery delays -30% with sales (East Texas Refrigeration)
+- 95%+ first-contact issue resolution; stockouts -20%; avg transaction value +5% (East Texas Refrigeration)
+- MBA, Texas Tech University (August 2026)
 
 ## Comp Strategy
 | Target | Requirement |
 |--------|-------------|
-| ~{$X}  | {conditions — e.g. fully remote, low intensity} |
-| {$Y}+  | {conditions — e.g. higher intensity acceptable} |
+| $50K+ base | Any acceptable location (see below) |
+| Higher | Expected for hybrid/on-site roles, which must be strong to compete with remote |
 
-**Hard floor: {$X}. Below that, FAIL regardless of other signals.**
+**Hard floor: $50K base. Below that, FAIL regardless of other signals.** For sales
+roles judge base pay (note OTE separately). If the JD gives no pay, don't fail on comp.
 
 ## Location Scoring
-How to score the "location" dimension. Adjust to your own policy.
-- Fully remote / async-first → **5.0**
-- Light hybrid (flexible, few days/month) → **4.0–5.0**
-- Regular hybrid or on-site, local (no move) → **{your score / comp condition}**
-- On-site requiring relocation → **{your score / comp condition}**
+- Fully remote (US) → **5.0**
+- Hybrid within ~30 miles of Ennis, TX (Waxahachie, Corsicana, Midlothian, Red Oak, Ferris, Lancaster) → **3.5**
+- Fully on-site within ~30 miles of Ennis → **2.5**
+- Hybrid/on-site beyond ~30 miles of Ennis (incl. most of Dallas proper, Fort Worth) → **1.0–1.5**
+- Requires relocation → **1.0**
 - High travel (>25%) → **deduct 0.5–1.0**
 
 ## Hard DQ Criteria — instant FAIL (< 3.0)
-Score ≤ 2.5 immediately and skip detailed analysis if ANY apply. These are the
-hard gaps you cannot bridge — be specific so triage can pattern-match them.
-- {e.g. Active license/clearance you do not hold}
-- {e.g. Primary hands-on skill outside your discipline}
-- {e.g. Stated comp ceiling below your floor}
-- {e.g. Travel above your limit for the role type}
+- Senior / lead / manager-of-managers level, or 5+ years of direct experience in the function required
+- Requires a license or clearance Grayson does not hold (e.g. CPA, security clearance)
+- Primarily a software engineering / developer role (hands-on coding required)
+- Stated pay ceiling below $50K base
+- On-site or hybrid outside ~30 miles of Ennis with no remote option
 
 ## Quick Scoring Guide
 
 Bands are relative to `triage_threshold` (`config/profile.yml → pipeline.triage_threshold`,
-default **3.5**, which is `TRIAGE_PASS_MIN` in `lib/score-action.mjs`), matching the verdict table in `modes/triage.md`. A score at or
-above the threshold is PASS. From the Maybe floor (3.0) up to that line is MARGINAL.
+default **3.5**). A score at or above the threshold is PASS; 3.0 up to it is MARGINAL.
 
 | Score | Verdict | What it means |
 |-------|---------|---------------|
-| ≥ threshold (default 3.5) | **PASS** | Clears the bar — strong archetype + comp + location, gaps bridgeable |
+| ≥ threshold (default 3.5) | **PASS** | Strong archetype + comp + location, gaps bridgeable |
 | 3.0 – (threshold − 0.1) | **MARGINAL** | Borderline — shown to user as one line |
-| < 3.0 | **FAIL** | Does not clear the bar — filtered |
+| < 3.0 | **FAIL** | Filtered |
 
 ## Soft Red Flags (−0.5 each, additive)
-Not disqualifiers, but they lower the score.
-- {e.g. A "required" cert you list as a gap}
-- {e.g. A delivery model or domain that needs a framing rewrite}
-- {e.g. Company stage/size you'd rather avoid}
+- Requires a certification not on the CV (e.g. PMP, CBAP, Six Sigma)
+- Requires specific tools not on the CV (e.g. SQL, Tableau/Power BI, Jira) as must-haves
+- 3–4 years of direct function experience required (a stretch, not a DQ)
+- Commission-heavy pay with base near the floor
 
 ## Priority Override List — always return PASS regardless of score
-Companies you want surfaced no matter what (specific interest, warm intro, etc.).
-- {Company name — reason}
+- (none yet)
