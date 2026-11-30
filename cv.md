@@ -20,6 +20,7 @@ July 2026 - Present
 - Execute high-volume outbound prospecting through cold calls, personalized emails, and LinkedIn messaging to create qualified sales opportunities.
 - Conduct in-depth account and stakeholder research to identify operational challenges, AI use cases, business trigger events, and executive priorities.
 - Translate complex enterprise AI solutions into business value while maintaining CRM accuracy, coordinating qualified meetings, and supporting sales handoffs.
+- Use AI tools (ChatGPT, Claude) daily for account research and drafting outreach, alongside Salesforce, ZoomInfo, LinkedIn Sales Navigator, and Nooks.
 
 ### Action Behavior Centers -- Round Rock, TX
 
@@ -55,5 +56,6 @@ May 2020 - July 2024
 
 ## Skills
 
-- **Technical:** Microsoft Office Suite, CRM systems, Salesforce, Google Workspace; Google Analytics certified
+- **Sales & AI tools:** Salesforce, LinkedIn Sales Navigator, ZoomInfo, Nooks, 4MINDS AI, ChatGPT, Claude
+- **Technical:** Microsoft Office Suite (Excel, PowerPoint), Microsoft Teams, Google Workspace, CRM systems; Google Analytics certified
 - **Sales:** Enterprise B2B prospecting, cold calling, email and LinkedIn outreach, account research, lead qualification, discovery, pipeline generation, executive engagement, opportunity development
