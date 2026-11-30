@@ -1,0 +1,219 @@
+timestamp	company	status
+2026-11-30T16:59:30.016Z	Anthropic	network
+2026-11-30T16:59:30.016Z	ByteDance	network
+2026-11-30T16:59:30.016Z	DeepSeek	network
+2026-11-30T16:59:30.016Z	PolyAI	network
+2026-11-30T16:59:30.016Z	Parloa	network
+2026-11-30T16:59:30.016Z	Intercom	network
+2026-11-30T16:59:30.016Z	Hume AI	network
+2026-11-30T16:59:30.016Z	ElevenLabs	network
+2026-11-30T16:59:30.016Z	Deepgram	network
+2026-11-30T16:59:30.016Z	Vapi	network
+2026-11-30T16:59:30.016Z	Bland AI	network
+2026-11-30T16:59:30.016Z	Retool	network
+2026-11-30T16:59:30.016Z	Gem	network
+2026-11-30T16:59:30.016Z	Airtable	network
+2026-11-30T16:59:30.016Z	Vercel	network
+2026-11-30T16:59:30.016Z	Temporal	network
+2026-11-30T16:59:30.016Z	Arize AI	network
+2026-11-30T16:59:30.016Z	RunPod	network
+2026-11-30T16:59:30.016Z	Weights & Biases (CoreWeave)	network
+2026-11-30T16:59:30.016Z	Glean	network
+2026-11-30T16:59:30.016Z	Ada	network
+2026-11-30T16:59:30.016Z	Sierra	network
+2026-11-30T16:59:30.016Z	Decagon	network
+2026-11-30T16:59:30.016Z	Dialpad	network
+2026-11-30T16:59:30.016Z	Gong	network
+2026-11-30T16:59:30.016Z	Speechmatics	network
+2026-11-30T16:59:30.016Z	n8n	network
+2026-11-30T16:59:30.016Z	Zapier	network
+2026-11-30T16:59:30.016Z	Boomi	network
+2026-11-30T16:59:30.016Z	Cohere	network
+2026-11-30T16:59:30.016Z	LangChain	network
+2026-11-30T16:59:30.016Z	Pinecone	network
+2026-11-30T16:59:30.016Z	Mistral AI	network
+2026-11-30T16:59:30.016Z	Palantir	network
+2026-11-30T16:59:30.016Z	Later	network
+2026-11-30T16:59:30.016Z	Safari AI	network
+2026-11-30T16:59:30.016Z	Hootsuite	network
+2026-11-30T16:59:30.016Z	Klue	network
+2026-11-30T16:59:30.016Z	Glacis AI	network
+2026-11-30T16:59:30.016Z	Semios	network
+2026-11-30T16:59:30.016Z	Ratehub	network
+2026-11-30T16:59:30.016Z	Factorial	network
+2026-11-30T16:59:30.016Z	Productsup	network
+2026-11-30T16:59:30.016Z	Attio	network
+2026-11-30T16:59:30.016Z	Tinybird	network
+2026-11-30T16:59:30.016Z	Travelperk	network
+2026-11-30T16:59:30.016Z	Channable	network
+2026-11-30T16:59:30.016Z	Shiji Group	network
+2026-11-30T16:59:30.016Z	Remote	network
+2026-11-30T16:59:30.016Z	AMCS Group	network
+2026-11-30T16:59:30.016Z	Aleph Alpha	network
+2026-11-30T16:59:30.016Z	DeepL	network
+2026-11-30T16:59:30.016Z	Black Forest Labs	network
+2026-11-30T16:59:30.016Z	Helsing	network
+2026-11-30T16:59:30.016Z	Celonis	network
+2026-11-30T16:59:30.016Z	Contentful	network
+2026-11-30T16:59:30.016Z	GetYourGuide	network
+2026-11-30T16:59:30.016Z	HelloFresh	network
+2026-11-30T16:59:30.016Z	Allianz	network
+2026-11-30T16:59:30.016Z	N26	network
+2026-11-30T16:59:30.016Z	Trade Republic	network
+2026-11-30T16:59:30.016Z	SumUp	network
+2026-11-30T16:59:30.016Z	Qonto	network
+2026-11-30T16:59:30.016Z	Forto	network
+2026-11-30T16:59:30.016Z	Nortal	network
+2026-11-30T16:59:30.016Z	Lakera	network
+2026-11-30T16:59:30.016Z	Scandit	network
+2026-11-30T16:59:30.016Z	Cradle	network
+2026-11-30T16:59:30.016Z	Hugging Face	network
+2026-11-30T16:59:30.016Z	Photoroom	network
+2026-11-30T16:59:30.016Z	Pigment	network
+2026-11-30T16:59:30.016Z	Diabolocom	network
+2026-11-30T16:59:30.016Z	Doctolib	network
+2026-11-30T16:59:30.016Z	Wayve	network
+2026-11-30T16:59:30.016Z	Isomorphic Labs	network
+2026-11-30T16:59:30.016Z	PhysicsX	network
+2026-11-30T16:59:30.016Z	Stability AI	network
+2026-11-30T16:59:30.016Z	Synthesia	network
+2026-11-30T16:59:30.016Z	Faculty	network
+2026-11-30T16:59:30.016Z	Causaly	network
+2026-11-30T16:59:30.016Z	Lovable	network
+2026-11-30T16:59:30.016Z	Legora	network
+2026-11-30T16:59:30.016Z	Spotify	network
+2026-11-30T16:59:30.016Z	Klarna	network
+2026-11-30T16:59:30.016Z	Bolt	network
+2026-11-30T16:59:30.016Z	BMW Group	network
+2026-11-30T16:59:30.016Z	CARIAD (Volkswagen)	network
+2026-11-30T16:59:30.016Z	Mollie	network
+2026-11-30T16:59:30.016Z	Hotjar	network
+2026-11-30T16:59:30.016Z	Toggl	network
+2026-11-30T16:59:30.016Z	Doist	network
+2026-11-30T16:59:30.016Z	Corti	network
+2026-11-30T16:59:30.016Z	Pleo	network
+2026-11-30T16:59:30.016Z	Templafy	network
+2026-11-30T16:59:30.016Z	Amplemarket	network
+2026-11-30T16:59:30.016Z	Naturgy	network
+2026-11-30T16:59:30.016Z	Bit2Me	network
+2026-11-30T16:59:30.016Z	Perplexity	network
+2026-11-30T16:59:30.016Z	Clay Labs	network
+2026-11-30T16:59:30.016Z	Runway	network
+2026-11-30T16:59:30.016Z	WorkOS	network
+2026-11-30T16:59:30.016Z	CloudBees	network
+2026-11-30T16:59:30.016Z	Supabase	network
+2026-11-30T16:59:30.016Z	Resend	network
+2026-11-30T16:59:30.016Z	Clerk	network
+2026-11-30T16:59:30.016Z	Inngest	network
+2026-11-30T16:59:30.016Z	PlanetScale	network
+2026-11-30T16:59:30.016Z	Freshworks	network
+2026-11-30T16:59:30.016Z	SolidJobs IT	network
+2026-11-30T17:12:36.274Z	Anthropic	reachable
+2026-11-30T17:12:36.274Z	ByteDance	network
+2026-11-30T17:12:36.274Z	DeepSeek	network
+2026-11-30T17:12:36.274Z	PolyAI	reachable
+2026-11-30T17:12:36.274Z	Parloa	reachable
+2026-11-30T17:12:36.274Z	Intercom	reachable
+2026-11-30T17:12:36.274Z	Hume AI	reachable
+2026-11-30T17:12:36.274Z	ElevenLabs	reachable
+2026-11-30T17:12:36.274Z	Deepgram	reachable
+2026-11-30T17:12:36.274Z	Vapi	reachable
+2026-11-30T17:12:36.274Z	Bland AI	reachable
+2026-11-30T17:12:36.274Z	Retool	network
+2026-11-30T17:12:36.274Z	Gem	network
+2026-11-30T17:12:36.274Z	Airtable	reachable
+2026-11-30T17:12:36.274Z	Vercel	reachable
+2026-11-30T17:12:36.274Z	Temporal	reachable
+2026-11-30T17:12:36.274Z	Arize AI	reachable
+2026-11-30T17:12:36.274Z	RunPod	reachable
+2026-11-30T17:12:36.274Z	Weights & Biases (CoreWeave)	reachable
+2026-11-30T17:12:36.274Z	Glean	reachable
+2026-11-30T17:12:36.274Z	Ada	empty
+2026-11-30T17:12:36.274Z	Sierra	reachable
+2026-11-30T17:12:36.274Z	Decagon	reachable
+2026-11-30T17:12:36.274Z	Dialpad	reachable
+2026-11-30T17:12:36.274Z	Gong	reachable
+2026-11-30T17:12:36.274Z	Speechmatics	reachable
+2026-11-30T17:12:36.274Z	n8n	reachable
+2026-11-30T17:12:36.274Z	Zapier	reachable
+2026-11-30T17:12:36.274Z	Boomi	reachable
+2026-11-30T17:12:36.274Z	Cohere	reachable
+2026-11-30T17:12:36.274Z	LangChain	reachable
+2026-11-30T17:12:36.274Z	Pinecone	reachable
+2026-11-30T17:12:36.274Z	Mistral AI	reachable
+2026-11-30T17:12:36.274Z	Palantir	reachable
+2026-11-30T17:12:36.274Z	Later	reachable
+2026-11-30T17:12:36.274Z	Safari AI	reachable
+2026-11-30T17:12:36.274Z	Hootsuite	reachable
+2026-11-30T17:12:36.274Z	Klue	reachable
+2026-11-30T17:12:36.274Z	Glacis AI	reachable
+2026-11-30T17:12:36.274Z	Semios	reachable
+2026-11-30T17:12:36.274Z	Ratehub	network
+2026-11-30T17:12:36.274Z	Factorial	network
+2026-11-30T17:12:36.274Z	Productsup	network
+2026-11-30T17:12:36.274Z	Attio	reachable
+2026-11-30T17:12:36.274Z	Tinybird	reachable
+2026-11-30T17:12:36.274Z	Travelperk	reachable
+2026-11-30T17:12:36.274Z	Channable	network
+2026-11-30T17:12:36.274Z	Shiji Group	network
+2026-11-30T17:12:36.274Z	Remote	network
+2026-11-30T17:12:36.274Z	AMCS Group	network
+2026-11-30T17:12:36.274Z	Aleph Alpha	reachable
+2026-11-30T17:12:36.274Z	DeepL	reachable
+2026-11-30T17:12:36.274Z	Black Forest Labs	reachable
+2026-11-30T17:12:36.274Z	Helsing	reachable
+2026-11-30T17:12:36.274Z	Celonis	reachable
+2026-11-30T17:12:36.274Z	Contentful	reachable
+2026-11-30T17:12:36.274Z	GetYourGuide	reachable
+2026-11-30T17:12:36.274Z	HelloFresh	reachable
+2026-11-30T17:12:36.274Z	Allianz	network
+2026-11-30T17:12:36.274Z	N26	reachable
+2026-11-30T17:12:36.274Z	Trade Republic	reachable
+2026-11-30T17:12:36.274Z	SumUp	reachable
+2026-11-30T17:12:36.274Z	Qonto	reachable
+2026-11-30T17:12:36.274Z	Forto	reachable
+2026-11-30T17:12:36.274Z	Nortal	network
+2026-11-30T17:12:36.274Z	Lakera	empty
+2026-11-30T17:12:36.274Z	Scandit	reachable
+2026-11-30T17:12:36.274Z	Cradle	reachable
+2026-11-30T17:12:36.274Z	Hugging Face	reachable
+2026-11-30T17:12:36.274Z	Photoroom	reachable
+2026-11-30T17:12:36.274Z	Pigment	reachable
+2026-11-30T17:12:36.274Z	Diabolocom	reachable
+2026-11-30T17:12:36.274Z	Doctolib	reachable
+2026-11-30T17:12:36.274Z	Wayve	reachable
+2026-11-30T17:12:36.274Z	Isomorphic Labs	reachable
+2026-11-30T17:12:36.274Z	PhysicsX	reachable
+2026-11-30T17:12:36.274Z	Stability AI	reachable
+2026-11-30T17:12:36.274Z	Synthesia	reachable
+2026-11-30T17:12:36.274Z	Faculty	reachable
+2026-11-30T17:12:36.274Z	Causaly	reachable
+2026-11-30T17:12:36.274Z	Lovable	reachable
+2026-11-30T17:12:36.274Z	Legora	reachable
+2026-11-30T17:12:36.274Z	Spotify	reachable
+2026-11-30T17:12:36.274Z	Klarna	network
+2026-11-30T17:12:36.274Z	Bolt	network
+2026-11-30T17:12:36.274Z	BMW Group	network
+2026-11-30T17:12:36.274Z	CARIAD (Volkswagen)	network
+2026-11-30T17:12:36.274Z	Mollie	reachable
+2026-11-30T17:12:36.274Z	Hotjar	reachable
+2026-11-30T17:12:36.274Z	Toggl	reachable
+2026-11-30T17:12:36.274Z	Doist	reachable
+2026-11-30T17:12:36.274Z	Corti	reachable
+2026-11-30T17:12:36.274Z	Pleo	reachable
+2026-11-30T17:12:36.274Z	Templafy	network
+2026-11-30T17:12:36.274Z	Amplemarket	reachable
+2026-11-30T17:12:36.274Z	Naturgy	network
+2026-11-30T17:12:36.274Z	Bit2Me	network
+2026-11-30T17:12:36.274Z	Perplexity	reachable
+2026-11-30T17:12:36.274Z	Clay Labs	reachable
+2026-11-30T17:12:36.274Z	Runway	reachable
+2026-11-30T17:12:36.274Z	WorkOS	reachable
+2026-11-30T17:12:36.274Z	CloudBees	network
+2026-11-30T17:12:36.274Z	Supabase	reachable
+2026-11-30T17:12:36.274Z	Resend	reachable
+2026-11-30T17:12:36.274Z	Clerk	reachable
+2026-11-30T17:12:36.274Z	Inngest	reachable
+2026-11-30T17:12:36.274Z	PlanetScale	reachable
+2026-11-30T17:12:36.274Z	Freshworks	network
+2026-11-30T17:12:36.274Z	SolidJobs IT	network
