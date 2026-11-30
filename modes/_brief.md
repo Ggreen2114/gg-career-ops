@@ -7,7 +7,7 @@
 Early-career (entry/associate level). MBA (Texas Tech, Aug 2026), BS Baylor (2024).
 Current: enterprise AI Sales Development Rep at memoryBlue (since July 2026).
 Prior: sales assistant + assistant warehouse manager (2020–2024), behavior tech.
-Based in Ennis, TX (Central time). Work authorization: not yet stated.
+Based in Ennis, TX (Central time). Authorized to work in the US; no sponsorship needed.
 
 ## Target Archetypes
 | # | Archetype | What they buy (your proof) |

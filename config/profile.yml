@@ -95,7 +95,7 @@ location:
   # needed there). Drives the Work-Authorization signal in job evaluation
   # (modes/oferta.md → Block A "Work-authorization check"). Optional — omit or
   # leave [] if not applicable; the free-text visa_status above still applies.
-  authorized_in: []
+  authorized_in: ["United States"]
   # true if you need visa sponsorship for roles OUTSIDE authorized_in. When a JD
   # explicitly states it will not sponsor, that is a hard blocker (see
   # modes/_profile.md "Your Location Policy"). Omit → treated as false.
@@ -281,7 +281,7 @@ cv:
   # A value that is set but unusable (max_pages: 0, strict_pages: "yes") stops
   # a CV render with a message naming it, rather than falling back to 2 pages,
   # unless a flag passed for that render overrides the key.
-  # max_pages: 1
+  max_pages: 1
   # strict_pages: true
   #
   # (Optional) For CVs you attach by hand (LinkedIn Easy Apply, email): every
