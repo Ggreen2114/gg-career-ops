@@ -56,6 +56,6 @@ May 2020 - July 2024
 
 ## Skills
 
-- **Sales & AI tools:** Salesforce, LinkedIn Sales Navigator, ZoomInfo, Nooks, 4MINDS AI, ChatGPT, Claude
+- **Sales & AI tools:** Salesforce, HubSpot, LinkedIn Sales Navigator, ZoomInfo, Nooks, 4MINDS AI, ChatGPT, Claude
 - **Technical:** Microsoft Office Suite (Excel, PowerPoint), Microsoft Teams, Google Workspace, CRM systems; Google Analytics certified
 - **Sales:** Enterprise B2B prospecting, cold calling, email and LinkedIn outreach, account research, lead qualification, discovery, pipeline generation, executive engagement, opportunity development
